@@ -1,0 +1,27 @@
+{
+	"name": "workpoint",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"test": "vitest",
+		"cf-typegen": "wrangler types"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.8.19",
+		"@types/node": "^25.0.0",
+		"typescript": "^5.5.2",
+		"vitest": "~3.2.0",
+		"wrangler": "^4.53.0"
+	},
+	"dependencies": {
+		"@aws-sdk/client-s3": "^3.948.0",
+		"@jitl/quickjs-wasmfile-release-sync": "^0.31.0",
+		"boto3": "^0.0.1",
+		"js-interpreter": "^6.0.1",
+		"quickjs-emscripten": "^0.31.0",
+		"tslib": "^2.8.1"
+	}
+}

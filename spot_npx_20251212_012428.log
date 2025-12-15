@@ -1,0 +1,20 @@
+--- SPOT SESSION START: 2025-12-12 01:24:28.033039 ---
+--- COMMAND: npx wrangler deploy ---
+
+
+ ⛅️ wrangler 4.53.0 (update available 4.54.0)
+─────────────────────────────────────────────
+Total Upload: 637.65 KiB / gzip: 264.39 KiB
+Worker Startup Time: 13 ms
+Your Worker has access to the following bindings:
+Binding                                  Resource       
+env.BENCH_BUCKET (benchmark-bucket)      R2 Bucket      
+
+Uploaded workpoint (3.58 sec)
+Deployed workpoint triggers (1.32 sec)
+  https://workpoint.dehnbostele.workers.dev
+Current Version ID: 69066896-78d9-44b9-bad0-18f25a48d6d4
+
+--- SPOT SESSION END: 2025-12-12 01:24:35.338323 ---
+--- DURATION: 7.31s ---
+--- EXIT CODE: 0 ---
